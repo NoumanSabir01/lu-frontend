@@ -78,7 +78,7 @@ export function OperationalSideEntryForm({
       />
 
       {affectedAppointment === "new_patient_flow" && (
-        <p className="-mt-3! text-[13px] text-muted-foreground">
+        <p className="-mt-2!  text-[12px] text-[#757886]">
           New patient flow interrupted
         </p>
       )}

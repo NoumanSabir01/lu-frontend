@@ -3,11 +3,11 @@ import { cn } from "@/lib/utils";
 import { cva, type VariantProps } from "class-variance-authority";
 
 const appButtonVariants = cva(
-  "w-full cursor-pointer rounded-[10px] text-[15px] font-medium transition-colors",
+  "w-full cursor-pointer rounded-[10px] text-[15px] font-medium transition-colors disabled:opacity-80 ",
   {
     variants: {
       variant: {
-        primary: "bg-primary text-primary-foreground hover:bg-primary/90",
+        primary: "bg-[#97A2B6] text-primary-foreground hover:bg-primary/90",
         secondary:
           "border border-border bg-transparent text-foreground hover:bg-muted",
         destructive:

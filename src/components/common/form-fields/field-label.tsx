@@ -17,7 +17,7 @@ export function FieldLabel({
     <label
       htmlFor={htmlFor}
       className={cn(
-        "block text-base font-medium leading-none text-[#3F4658] mb-4",
+        "block text-base font-normal leading-none text-[#3F4658] mb-5",
         className,
       )}
     >

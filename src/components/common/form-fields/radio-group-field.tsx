@@ -55,7 +55,7 @@ export function RadioGroupField<
             className="flex cursor-pointer items-center gap-2.5"
           >
             <RadioGroupItem value={option.value} />
-            <span className="text-[15px] text-[#8A8A8A]">{option.label}</span>
+            <span className="text-[14px] text-[#8A8A8A]">{option.label}</span>
           </label>
         ))}
       </RadioGroup>

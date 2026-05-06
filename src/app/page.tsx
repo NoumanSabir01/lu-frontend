@@ -13,8 +13,8 @@ export default function Home() {
 
   return (
     <main className="flex min-h-screen items-center justify-center bg-background p-4 sm:p-8">
-      <div className="w-full max-w-[420px] rounded-2xl bg-card p-6 shadow-lg sm:p-8">
-        <h1 className="mb-6 text-xl font-semibold text-card-foreground">
+      <div className="w-full max-w-[380px] bg-card p-6 shadow-[0_2px_8px_rgba(0,0,0,0.08)] sm:p-8">
+        <h1 className="mb-6 text-xl  text-black font-medium">
           Operational Side Entry
         </h1>
 
